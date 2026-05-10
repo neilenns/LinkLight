@@ -160,3 +160,4 @@ GitHub Actions workflows are provided for automated builds:
   uploads the binaries as a build artifact.
 - **`build-release.yml`** — builds and attaches `firmware.bin`, `firmware.elf`,
   and `littlefs.bin` to every GitHub release.
+
